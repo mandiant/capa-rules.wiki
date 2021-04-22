@@ -1,6 +1,18 @@
 Writing capa rules should be fun!
 Here's a great way to get started.
 
+### prerequisites
+
+### writing a rule
+
+### capafmt
+
+### linter
+
+### opening a PR
+
+#### reviewing Continuous Integration (CI) results
+
 ## resources
 
   - [capa rule format](https://github.com/fireeye/capa-rules/blob/master/doc/format.md)
